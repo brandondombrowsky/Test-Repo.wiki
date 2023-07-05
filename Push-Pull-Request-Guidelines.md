@@ -1,0 +1,1 @@
+This is how we will ask contributors to submit their work.
