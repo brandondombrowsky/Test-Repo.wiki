@@ -1,0 +1,1 @@
+This will be the page to address files: images, media, etc.
